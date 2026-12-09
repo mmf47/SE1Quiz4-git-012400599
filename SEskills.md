@@ -1,0 +1,3 @@
+requirments gathering
+architectral design
+collaborative working on github
